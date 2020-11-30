@@ -1,10 +1,12 @@
 ### Meeting Times;
 
+PROJECT PART 2
 (Spring Planning Oct 11 - Oct 17 - Team will focus on completion of Product Backlog, UI mockups and storyboard sequences and UML )
 
 * Oct 13, 2020 - Discussion to divide project part 2 between pairs of team members
 * Oct 15, 2020 - Completion of product backlog, Completion of UI mockups, Completion of UML
 
+PROJECT PART 3
 (Sprint planning Oct 25 - Oct 31 - Team will focus om UI mockups, setting up Firebase, implementing initial app framework and sign in feature. Each member will assign themselves project stories to work on and update the team via discord chat as they complete them)
 
 * Oct 26, 2020 - Revised UI mockups
@@ -38,7 +40,7 @@
               - Implemented update to Javadoc
               
                
-
+PROJECT PART 4
 (Reading Week Nov 8 - Nov 14 ~ Reading Week)
 
 (Sprint planning Nov 15 - Nov 21 -Team will focus on implementing and resolving issues mentioned from project part 3 breakdown. Complete functionality for Book search, User Profile search, View Book requests. Complete accept/decline book request functionality. Update Firestore database to reflect and resolve any issue with changes. Updates to edit book page)
