@@ -20,6 +20,7 @@ Project Part 3 Work Division:
 * Add book photos
 2. cheming
 *  Framework for accept/decline book request
+*  Added tests
 3. lclarke1
 *  Framework for search user story
 4. svtruong
