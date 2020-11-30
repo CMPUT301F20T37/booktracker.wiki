@@ -12,16 +12,28 @@ Project Part 2 Work Division:
  * lclarke1 
 
 Project Part 4 Work Division:
-1. Book Search, remove redundant back buttons, set/view book pick up locations
- * mackbar
-2. View Book Requests, accept/decline book requests, added tests
- * cheming
-3. User Profile Search, UML diagram update, wiki documentation
- * lclarke1
-4. Modifying book status via lend/accept button, added tests
- * svtruong
-5. Push Notification and Alerts tab notifications, UI updates 
- * idicipul
+1. mackbar
+ * Book Search
+ * remove redundant back buttons
+ * set/view book pick up locations
+2. cheming
+ * list of books borrowed + lent out
+ * accept/decline book requests
+ * added comment, tests
+ * updated javadoc
+ * book filters
+ * updated UI using application 
+3. lclarke1
+ * User Profile Search
+ * UML diagram update
+ * wiki documentation
+4. svtruong
+ * Modifying book status via lend/accept button
+ * added tests
+5. idicipul 
+ * Push Notification
+ * Alerts tab notifications
+ * UI updates 
 
 
 
