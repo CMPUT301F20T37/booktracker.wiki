@@ -11,6 +11,31 @@ Project Part 2 Work Division:
  * cheming 
  * lclarke1 
 
+Project Part 3 Work Division:
+1. mackbar
+* Firebase setup and integration
+* Sign-in feature
+* Initial app framework
+* Editing user profile story
+* Add book photos
+2. cheming
+*  Framework for accept/decline book request
+3. lclarke1
+*  Framework for search user story
+4. svtruong
+*  Initial app framework
+*  Scanner story 
+*  View profile story
+*  Integrated travisCI
+*  Added Tests
+5. idicipul
+*  Revised UI mockups
+*  Initial app framework
+*  Add book story
+*  Delete book story
+
+
+
 Project Part 4 Work Division:
 1. mackbar
  * Book Search
