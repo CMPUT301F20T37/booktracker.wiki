@@ -6,6 +6,7 @@ PROJECT PART 2
 * Oct 13, 2020 - Discussion to divide project part 2 between pairs of team members
 * Oct 15, 2020 - Completion of product backlog, Completion of UI mockups, Completion of UML
 
+
 PROJECT PART 3
 (Sprint planning Oct 25 - Oct 31 - Team will focus om UI mockups, setting up Firebase, implementing initial app framework and sign in feature. Each member will assign themselves project stories to work on and update the team via discord chat as they complete them)
 
