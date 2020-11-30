@@ -5,7 +5,48 @@
 * Oct 25, 2020 (3-4)
 * Oct 28, 2020 (5-7)
 * Nov 1, 2020 (2-3)
-* Nov 21, 2020 (2-3) - Fixing and organizing database and modifying book status
+
+(Reading Week Nov 8 - Nov 14 ~ Reading Week)
+
+(Spring planning Nov 15 - Nov 21 -Team will focus on implementing and resolving issues mentioned from project part 3 breakdown. UI changes, complete functionality for scanning to borrow, lend, accept. Complete notification functionality and implement UI changes to support new functionality. Implement additional tests and update documentation)
+
+* Nov 17, 2020 - Discussed and divided remaining functionality between team members
+* Nov 19, 2020 - Completion of Book Search story
+               - Completion of View Book Request story, view requests on a book via tracker button in BookPageFragment 
+               - Updates to edit book page
+* Nov 20, 2020 - Discussed and implemented Accept/Decline book request functionality
+               - Removed old requests from Firestore to ensure there is no issue with new Accept/Decline functionality
+* Nov 21, 2020 - Fixing and organizing database and modifying book status
+               - Discussed and implemented location picker
+               - Completion of Search User Profile story
+             
+                      
+(Spring planning Nov 22 - Nov 28 -Team will focus on implementing and resolving issues mentioned from project part 3 breakdown. UI changes, complete functionality for scanning to borrow, lend, accept. Complete notification functionality and implement UI changes to support new functionality. Implement additional tests and update documentation)
+
+* Nov 22, 2020 - Discussed and finalized implementation of Lend/Accept button
+* Nov 23, 2020 - Completion of Location stories and scan to lend button
+               - discussed implementation of viewing books borrowed from dashboard          
+* Nov 24, 2020 - Discussed and decided to repurpose messages tab into alerts in notifications fragment
+* Nov 25, 2020 - Discussed layout, return button implementation
+* Nov 26, 2020 - Discussed and implemented updates to layouts. Discussed device compatibility. 
+* Nov 27, 2020 - Discussed implementation of notifications and notification types
+               - Borrower requests book  -> Owner gets 'New Book Request' message
+               - Owner declines request -> Borrower gets 'Book Request Declined' message
+               - Owner accepts book   -> Borrower gets 'Book Request Accepted'  message
+               - Owner scans book to be lent   -> Borrower get message that book has been scanned and they should scan when received
+               - Borrower scans book  -> Owner gets message that book has been   successfully lent
+               - Borrower scans book to return  -> Owner gets message that return process begun and they should scan when received
+               - Owner scans book that is returned  -> Borrower gets message that owner has  received book
+               - UI changes
+* Nov 28, 2020 - Discussed and implemented push notifications for book requests and other notification types
+               - Completion of UML diagram update
+
+
+
+(Sprint planning Nov 29 - Dec 5th ~ Team will focus efforts on creating demonstration video, completing tests, Javadoc, and other documentation. Complete final touches on project, ensure all issue from project part 3 breakdown have been addressed)
+
+* Nov 29, 2020 - Modify app to remove redundant back arrow buttons, discussed and implemented UI changes
+               - Discussion and creation of demo video and voice over for part 4 submission
 
 
 
