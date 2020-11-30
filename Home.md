@@ -16,6 +16,7 @@ Project Part 4 Work Division:
  * Book Search
  * remove redundant back buttons
  * set/view book pick up locations
+ * editing book picture
 2. cheming
  * list of books borrowed + lent out
  * accept/decline book requests
