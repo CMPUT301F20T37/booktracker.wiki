@@ -8,7 +8,7 @@
 
 (Reading Week Nov 8 - Nov 14 ~ Reading Week)
 
-(Spring planning Nov 15 - Nov 21 -Team will focus on implementing and resolving issues mentioned from project part 3 breakdown. Complete functionality for Book search, User Profile search, View Book requests. Complete accept/decline book request functionality. Update Firestore database to reflect and resolve any issue with changes. Updates to edit book page)
+(Sprint planning Nov 15 - Nov 21 -Team will focus on implementing and resolving issues mentioned from project part 3 breakdown. Complete functionality for Book search, User Profile search, View Book requests. Complete accept/decline book request functionality. Update Firestore database to reflect and resolve any issue with changes. Updates to edit book page)
 
 * Nov 17, 2020 - Discussed and divided remaining functionality between team members
 * Nov 19, 2020 - Completion of Book Search story
