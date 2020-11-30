@@ -22,6 +22,7 @@ Project Part 3 Work Division:
 2. cheming
 *  Framework for accept/decline book request
 *  Added tests
+*  Added list of available books to home
 3. lclarke1
 *  Framework for search user story
 4. svtruong
