@@ -17,7 +17,8 @@ Project Part 3 Work Division:
 * Sign-in feature
 * Initial app framework
 * Editing user profile story
-* Add book photos
+* Add book photos (Photograph stories)
+* Added base test cases
 2. cheming
 *  Framework for accept/decline book request
 *  Added tests
